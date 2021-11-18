@@ -2,7 +2,6 @@
 ## Tareas Completadas
 |Título|Size|Estado|
 |------|----|------|
-
 |Conseguir licencia de UIZARD.|XXXL|Done|
 |Escribir los usuarios en la wiki.|XS|Done|
 |Escribir los requerimientos generales en la wiki.|S|Done|
